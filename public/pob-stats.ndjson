@@ -9800,7 +9800,7 @@
 {"unique":"Doon Cuebiyari","fixed":["effect_351343865","stat_1050105434","stat_2192181096","stat_2891184298","stat_4080418644","stat_679194784"]}
 {"unique":"Doppelgänger Guise","fixed":["effect_1306984944","stat_2504632495","stat_2692289207","stat_3797538318","stat_388639924"]}
 {"unique":"Doryani's Catalyst","fixed":["effect_3828086965","stat_1940865751","stat_210067635","stat_2891184298","stat_3141070085","stat_587431675","stat_681332047","stat_720395808","stat_960081730"]}
-{"unique":"Doryani's Delusion","fixed":["pseudo_increased_movement_speed","stat_2250533757"],"multiBase":true}
+{"unique":"Doryani's Delusion","fixed":["stat_3299347043","pseudo_increased_movement_speed","stat_2250533757"],"multiBase":true}
 {"unique":"Doryani's Fist","fixed":["effect_2753888557","stat_1538773178","stat_3081816887","stat_347328113","stat_3489782002","stat_3597806437","stat_3835522656","stat_4052037485"]}
 {"unique":"Doryani's Invitation","fixed":["stat_1310194496","stat_1478637533","stat_1671376347","stat_1743742391","stat_1982347220","stat_2231156303","stat_2332726055","stat_2459451600","stat_2508100173","stat_2696663331","stat_3291658075","stat_3372524247","stat_3484657501","stat_3764265320","stat_3848282610","stat_3888064854","stat_3962278098","stat_3999401129","stat_4220027924","stat_4228951304","stat_758685542","stat_796406325","stat_80079005","stat_806147232","stat_809229260"]}
 {"unique":"Doryani's Prototype","fixed":["stat_2075742842","stat_2134207902","stat_3299347043","stat_3321629045","stat_3549734978","stat_3999959974"]}
