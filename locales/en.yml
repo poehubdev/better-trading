@@ -99,6 +99,9 @@ pageBookmarksClearSearch: Clear search
 pageBookmarksNoMatches: 'No folders or trades match "$1"'
 pageBookmarksShowArchivedFolders: Show archive
 pageBookmarksShowUnarchivedFolders: Return to active folders
+pageBookmarksDeleteArchivedFolders: Delete all archived folders
+pageBookmarksDeleteArchivedFoldersConfirmation: "Delete every archived folder ($1) and its trades? This can't be undone."
+pageBookmarksDeleteArchivedFoldersSuccessFlash: 'Archived folders deleted: $1.'
 pageBookmarksFoldersWarning: "Many active folders slow the trade site down. Archive the ones you're not using."
 pageBookmarksDeleteFolderSuccessFlash: 'The folder "$1" has been deleted.'
 pageBookmarksUpdateFolderSuccessFlash: 'The folder "$1" has been updated.'

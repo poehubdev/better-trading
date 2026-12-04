@@ -220,6 +220,12 @@
   &[aria-pressed='true'] {
     color: variables.$gold-light;
   }
+
+  // Destructive: red instead of gold on hover, like the Pinned items "Clear"
+  &.isDanger:hover,
+  &.isDanger:focus-visible {
+    color: #e08080;
+  }
 }
 
 .empty {

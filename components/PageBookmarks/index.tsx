@@ -23,6 +23,7 @@ import ReturnToActiveFoldersIcon from '@/assets/icons/filled/return-to-active-fo
 import SearchIcon from '@/assets/icons/filled/search.svg?react';
 import FileImportIcon from '@/assets/icons/solid/file-import.svg?react';
 import FolderPlusIcon from '@/assets/icons/solid/folder-plus.svg?react';
+import TrashIcon from '@/assets/icons/solid/trash.svg?react';
 import LoadingContainer from '@/components/LoadingContainer';
 import { useFlashMessagesContext } from '@/contexts/FlashMessagesContext';
 import { useBookmarks } from '@/hooks/useBookmarks';
@@ -78,6 +79,9 @@ interface PageBookmarksProps {
   noMatchesMessage: (query: string) => string;
   showArchivedLabel: string;
   showUnarchivedLabel: string;
+  deleteArchivedFoldersLabel: string;
+  deleteArchivedFoldersConfirmation: (count: number) => string;
+  deleteArchivedFoldersSuccessMessage: (count: number) => string;
   createFolderLabel: string;
   importMenuLabel: string;
   importFolderLabel: string;
@@ -148,6 +152,9 @@ const PageBookmarks: React.FC<PageBookmarksProps> = ({
   noMatchesMessage,
   showArchivedLabel,
   showUnarchivedLabel,
+  deleteArchivedFoldersLabel,
+  deleteArchivedFoldersConfirmation,
+  deleteArchivedFoldersSuccessMessage,
   createFolderLabel,
   importMenuLabel,
   importFolderLabel,
@@ -219,6 +226,7 @@ const PageBookmarks: React.FC<PageBookmarksProps> = ({
   const [isShowingArchivedFolders, setIsShowingArchivedFolders] = useState(false);
   const [stagedTrade, setStagedTrade] = useState<StagedTrade | null>(null);
   const [stagedDeletingTrade, setStagedDeletingTrade] = useState<StagedDeletingTrade | null>(null);
+  const [isConfirmingArchiveDeletion, setIsConfirmingArchiveDeletion] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [searchedTrades, setSearchedTrades] = useState<Record<string, BookmarksTradeStruct[]>>({});
   const searchInputRef = useRef<HTMLInputElement>(null);
@@ -366,6 +374,17 @@ const PageBookmarks: React.FC<PageBookmarksProps> = ({
   const handleExportFolder = async (folder: BookmarksFolderStruct & { id: string }) => {
     try {
       setExportString(serializeFolder(folder, await fetchTradesByFolderId(folder.id)));
+    } catch {
+      addFlash(genericAlertMessage, 'alert');
+    }
+  };
+
+  // Deletes the archived Folders of the current Game Version; the archive view closes itself once empty
+  const handleDeleteArchivedFolders = async () => {
+    setIsConfirmingArchiveDeletion(false);
+    try {
+      for (const folder of archivedFolders) await bookmarks.deleteFolder(folder);
+      addFlash(deleteArchivedFoldersSuccessMessage(archivedFolders.length), 'success');
     } catch {
       addFlash(genericAlertMessage, 'alert');
     }
@@ -605,6 +624,17 @@ const PageBookmarks: React.FC<PageBookmarksProps> = ({
             </button>
           )}
 
+          {isShowingArchivedFolders && (
+            <button
+              type="button"
+              className={`${styles.viewAction} ${styles.isDanger}`}
+              aria-label={deleteArchivedFoldersLabel}
+              title={deleteArchivedFoldersLabel}
+              onClick={() => setIsConfirmingArchiveDeletion(true)}>
+              <TrashIcon aria-hidden />
+            </button>
+          )}
+
           {hasArchivedFolders && (
             <button
               type="button"
@@ -773,6 +803,19 @@ const PageBookmarks: React.FC<PageBookmarksProps> = ({
           cancelLabel={tradeDeletionCancelLabel}
           onCancel={() => setStagedDeletingTrade(null)}
           onConfirm={handleDeleteTrade}
+        />
+      )}
+
+      {isConfirmingArchiveDeletion && (
+        <TradeDeletion
+          modalTitle={tradeDeletionModalTitle}
+          modalCloseLabel={modalCloseLabel}
+          logoAlt={logoAlt}
+          confirmationMessage={deleteArchivedFoldersConfirmation(archivedFolders.length)}
+          deleteLabel={tradeDeletionDeleteLabel}
+          cancelLabel={tradeDeletionCancelLabel}
+          onCancel={() => setIsConfirmingArchiveDeletion(false)}
+          onConfirm={handleDeleteArchivedFolders}
         />
       )}
 

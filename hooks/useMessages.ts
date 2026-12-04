@@ -133,6 +133,11 @@ const buildMessages = () => ({
     noMatchesMessage: (query: string) => i18n.t('pageBookmarksNoMatches', [query]),
     showArchivedLabel: i18n.t('pageBookmarksShowArchivedFolders'),
     showUnarchivedLabel: i18n.t('pageBookmarksShowUnarchivedFolders'),
+    deleteArchivedFoldersLabel: i18n.t('pageBookmarksDeleteArchivedFolders'),
+    deleteArchivedFoldersConfirmation: (count: number) =>
+      i18n.t('pageBookmarksDeleteArchivedFoldersConfirmation', [String(count)]),
+    deleteArchivedFoldersSuccessMessage: (count: number) =>
+      i18n.t('pageBookmarksDeleteArchivedFoldersSuccessFlash', [String(count)]),
     createFolderLabel: i18n.t('pageBookmarksCreateFolder'),
     importMenuLabel: i18n.t('pageBookmarksImportMenu'),
     importFolderLabel: i18n.t('pageBookmarksImportFolder'),

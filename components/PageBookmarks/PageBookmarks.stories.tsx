@@ -235,4 +235,50 @@ export const EmptyWithArchive: Story = {
     }),
 };
 
+/** The archive's trash icon deletes every archived PoE 1 Folder after a confirmation; the PoE 2 one stays */
+export const DeleteArchive: Story = {
+  ...Default,
+  name: 'Delete the archive',
+  beforeEach: () =>
+    seedChromeStorage({
+      ...seed,
+      'bookmark-folders': [
+        ...seed['bookmark-folders'],
+        { id: 'f-older', title: 'Older league', version: '1', icon: null, archivedAt: 'Mon, 01 Jul 2025 10:00:00 GMT' },
+        {
+          id: 'f-poe2-old',
+          title: 'Early access',
+          version: '2',
+          icon: null,
+          archivedAt: 'Mon, 01 Jul 2025 10:00:00 GMT',
+        },
+      ],
+    }),
+  play: async ({ canvasElement }) => {
+    const messages = buildMessages().pageBookmarks;
+    const canvas = within(canvasElement);
+    // The confirmation Modal renders outside the canvas, into the body
+    const page = within(document.body);
+
+    await userEvent.click(await canvas.findByRole('button', { name: messages.showArchivedLabel }));
+    await waitFor(() => expect(getFolderTitles(canvasElement)).toEqual(['Last league', 'Older league']));
+
+    await userEvent.click(canvas.getByRole('button', { name: messages.deleteArchivedFoldersLabel }));
+    await expect(await page.findByText(messages.deleteArchivedFoldersConfirmation(2))).toBeVisible();
+    await userEvent.click(page.getByRole('button', { name: messages.tradeDeletionDeleteLabel }));
+
+    // The archive closes itself once empty
+    await waitFor(() =>
+      expect(getFolderTitles(canvasElement)).toEqual([
+        'Chaos recipe',
+        'Juggernaut gear',
+        'Miscellaneous searches without an icon',
+      ]),
+    );
+    await expect(canvas.queryByRole('button', { name: messages.showArchivedLabel })).toBeNull();
+    const stored = await bookmarksStorage.fetchFolders();
+    await expect(stored.map(folder => folder.id)).toEqual(['f-chaos', 'f-jugg', 'f-misc', 'f-titan', 'f-poe2-old']);
+  },
+};
+
 export default meta;

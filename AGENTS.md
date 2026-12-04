@@ -27,6 +27,8 @@ Package manager is pnpm (Node `lts/jod`, see `.nvmrc`).
 **Non-TTY shells (agents, scripts):** run `wxt`, `pnpm` and `git commit` (its hook calls pnpm) as
 `CI=true timeout 20 <cmd> < /dev/null`. Without `CI=true`, Vite watches stdin: a closed stdin makes `wxt build`
 exit 0 mid-build with an empty `.output/`, and a never-closing one makes `wxt prepare` (the `postinstall`) hang.
+For `git commit -F- <<'EOF'` the heredoc is the closed stdin: add no other redirect (`< /dev/stdin` fails in agent
+shells with "No such device or address").
 
 The husky pre-commit hook runs `lint-staged` (prettier + eslint --fix) and then `pnpm compile`, so type errors block
 commits. It does not run the tests.
@@ -156,7 +158,9 @@ import finds the icon by ascendancy name. Witchhunter keeps its icon `poe2-witch
 
 **Storybook**: stories run the real contexts and services; `.storybook/chrome-storage-mock.ts` is an in-memory
 `chrome.storage.local`, and `.storybook/mock-providers.tsx` has mock providers (`MockTradeHistoryProvider`, …) for
-seeding context state.
+seeding context state. Story `play` functions are not run by `pnpm test` (vitest has no Storybook project): open the
+story in `pnpm storybook` to run one. `Modal` (react-modal) renders into `document.body`, outside the story canvas,
+so a `play` finds its buttons with `within(document.body)`.
 
 **Dev tooling**: in `pnpm dev`, JSX elements carry `data-insp-path="file:line:col:tag"` (see `wxt.config.ts`), so
 an element on the page maps straight to its source. Saving a global Sass partial touches `styles/app.scss` to force
