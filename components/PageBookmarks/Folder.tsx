@@ -329,7 +329,9 @@ const Folder: React.FC<FolderProps> = ({
             role="button"
             tabIndex={0}>
             {folder.icon && <BookmarkFolderIcon icon={folder.icon} className={styles.headerIcon} />}
-            <div className={styles.headerLabel}>{highlight(folder.title, search?.titleIndices)}</div>
+            <div className={styles.headerLabel} title={folder.title}>
+              {highlight(folder.title, search?.titleIndices)}
+            </div>
             {!isArchived && <AngleDownIcon className={styles.expansionIndicator} />}
           </div>
 
@@ -388,7 +390,11 @@ const Folder: React.FC<FolderProps> = ({
                         ]}
                       />
                     }>
-                    <a href={getTradeUrl(trade, league)} className={styles.tradeLink} draggable={false}>
+                    <a
+                      href={getTradeUrl(trade, league)}
+                      className={styles.tradeLink}
+                      title={trade.title}
+                      draggable={false}>
                       {trade.completedAt && (
                         <span className={styles.tradeLinkCompleted}>
                           <CheckIcon />

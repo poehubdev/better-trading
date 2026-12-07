@@ -439,7 +439,10 @@ const PageBookmarks: React.FC<PageBookmarksProps> = ({
   const placeImportMenu = () => {
     const split = addRowSplitRef.current?.getBoundingClientRect();
     if (!split || !importMenuRef.current) return;
-    importMenuRef.current.style.top = `${split.bottom + 2}px`;
+    // Open upward when the split sits in the lower half, so the menu never runs past the viewport bottom
+    const opensUp = split.bottom > window.innerHeight / 2;
+    importMenuRef.current.style.top = opensUp ? 'auto' : `${split.bottom + 2}px`;
+    importMenuRef.current.style.bottom = opensUp ? `${window.innerHeight - split.top + 2}px` : 'auto';
     importMenuRef.current.style.right = `${document.documentElement.clientWidth - split.right}px`;
   };
 
