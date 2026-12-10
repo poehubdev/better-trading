@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T23:13:16.504225+00:00",
+  "title": "Design System: Better Trading",
+  "extensions": {
+    "colorMeta": {
+      "panel-black": {
+        "role": "neutral",
+        "displayName": "Panel Black",
+        "canonical": "#0a0a0a",
+        "tonalRamp": ["#262626", "#404040", "#595959", "#737373", "#999999", "#b8b8b8", "#d6d6d6", "#f2f2f2"]
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "Black",
+        "canonical": "#161616",
+        "tonalRamp": ["#262626", "#404040", "#595959", "#737373", "#999999", "#b8b8b8", "#d6d6d6", "#f2f2f2"]
+      },
+      "field-gray": {
+        "role": "neutral",
+        "displayName": "Field Gray",
+        "canonical": "#1e2124",
+        "tonalRamp": ["#242628", "#3a4046", "#515961", "#68737d", "#9099a2", "#b1b8be", "#d2d6da", "#f2f2f3"]
+      },
+      "gray": {
+        "role": "neutral",
+        "displayName": "Gray",
+        "canonical": "#373737",
+        "tonalRamp": ["#262626", "#404040", "#595959", "#737373", "#999999", "#b8b8b8", "#d6d6d6", "#f2f2f2"]
+      },
+      "gray-alt": {
+        "role": "neutral",
+        "displayName": "Gray Alt",
+        "canonical": "#7a7a7a",
+        "tonalRamp": ["#262626", "#404040", "#595959", "#737373", "#999999", "#b8b8b8", "#d6d6d6", "#f2f2f2"]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#262626", "#404040", "#595959", "#737373", "#999999", "#b8b8b8", "#d6d6d6", "#f2f2f2"]
+      },
+      "site-text": {
+        "role": "neutral",
+        "displayName": "Site Text",
+        "canonical": "#e2e2e2",
+        "tonalRamp": ["#262626", "#404040", "#595959", "#737373", "#999999", "#b8b8b8", "#d6d6d6", "#f2f2f2"]
+      },
+      "beige": {
+        "role": "neutral",
+        "displayName": "Beige",
+        "canonical": "#fff8e1",
+        "tonalRamp": ["#3d320f", "#806200", "#b28900", "#e6b000", "#ffcf33", "#ffde70", "#ffecad", "#faf6eb"]
+      },
+      "folder-blue": {
+        "role": "primary",
+        "displayName": "Folder Blue",
+        "canonical": "#0f304d",
+        "tonalRamp": ["#172736", "#15436b", "#1d5d95", "#2578c0", "#549dde", "#87bbe8", "#bbd8f2", "#edf3f7"]
+      },
+      "folder-blue-edge": {
+        "role": "primary",
+        "displayName": "Folder Blue Edge",
+        "canonical": "#4c4c7d",
+        "tonalRamp": ["#21212c", "#30304f", "#43436f", "#57578f", "#8080b2", "#a6a6c9", "#cccce0", "#f0f0f4"]
+      },
+      "active-gold": {
+        "role": "secondary",
+        "displayName": "Active Gold",
+        "canonical": "#5a3806",
+        "tonalRamp": ["#3a2a12", "#784a08", "#a7680b", "#d7860e", "#f2aa40", "#f6c379", "#faddb2", "#f9f4ec"]
+      },
+      "active-gold-edge": {
+        "role": "secondary",
+        "displayName": "Active Gold Edge",
+        "canonical": "#8a5609",
+        "tonalRamp": ["#3a2a12", "#784b08", "#a8680b", "#d7860e", "#f3aa3f", "#f6c479", "#faddb2", "#f9f4ec"]
+      },
+      "gold-light": {
+        "role": "secondary",
+        "displayName": "Gold Light",
+        "canonical": "#e9cf9f",
+        "tonalRamp": ["#352b18", "#684c18", "#916a21", "#bb882b", "#d9ac59", "#e4c58b", "#f0debd", "#f7f4ed"]
+      },
+      "hover-bronze": {
+        "role": "secondary",
+        "displayName": "Hover Bronze",
+        "canonical": "#533e22",
+        "tonalRamp": ["#30281d", "#5a4425", "#7f5f34", "#a37a43", "#c49f6e", "#d6bc9a", "#e7d9c5", "#f5f3ef"]
+      },
+      "alert-red": {
+        "role": "status",
+        "displayName": "Alert Red",
+        "canonical": "#5a0a09",
+        "tonalRamp": ["#391413", "#740d0c", "#a21210", "#d11715", "#ec4846", "#f27f7d", "#f8b6b5", "#f9ecec"]
+      },
+      "alert-red-edge": {
+        "role": "status",
+        "displayName": "Alert Red Edge",
+        "canonical": "#6d2725",
+        "tonalRamp": ["#321c1b", "#5f2220", "#85302d", "#ab3d3a", "#cb6967", "#db9694", "#eac3c2", "#f6efee"]
+      },
+      "warning-olive": {
+        "role": "status",
+        "displayName": "Warning Olive",
+        "canonical": "#666521",
+        "tonalRamp": ["#32321b", "#605f1f", "#87862c", "#adac38", "#cdcc65", "#dcdb93", "#ebeac1", "#f6f6ee"]
+      },
+      "warning-olive-edge": {
+        "role": "status",
+        "displayName": "Warning Olive Edge",
+        "canonical": "#7a7921",
+        "tonalRamp": ["#333319", "#64641b", "#8c8b26", "#b5b331", "#d4d25e", "#e1e08f", "#eeedbf", "#f7f7ee"]
+      },
+      "success-green": {
+        "role": "status",
+        "displayName": "Success Green",
+        "canonical": "#4b7e42",
+        "tonalRamp": ["#212d1f", "#32542c", "#46753d", "#5a974f", "#83b979", "#a8cea1", "#cde3c9", "#f1f5f0"]
+      },
+      "success-green-edge": {
+        "role": "status",
+        "displayName": "Success Green Edge",
+        "canonical": "#5e9954",
+        "tonalRamp": ["#222d20", "#33522d", "#47733f", "#5b9451", "#84b77b", "#a9cca3", "#cee2ca", "#f1f4f0"]
+      },
+      "brown": {
+        "role": "neutral",
+        "displayName": "Brown",
+        "canonical": "#634928",
+        "tonalRamp": ["#30271d", "#5b4325", "#7f5e33", "#a37942", "#c49e6e", "#d6bb99", "#e8d8c5", "#f5f3ef"]
+      }
+    },
+    "typographyMeta": {
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Header wordmark."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Folder headers and modal titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Page text, empty states, search."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, checkboxes, counts."
+      },
+      "menu": {
+        "displayName": "Menu",
+        "purpose": "Contextual menu items (Verdana)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pin-glow",
+        "value": "inset 0 0 10px 2px #4c4c7d",
+        "purpose": "Pinned item on the site's results; pulses to inset 0 0 20px 10px once when pinned."
+      },
+      {
+        "name": "well",
+        "value": "inset 0 1px 6px #000",
+        "purpose": "Recessed well in the bookmarks page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "standard",
+        "value": "0.2s ease",
+        "purpose": "Hover colour changes, panel collapse, fade-in and slide-fade-in (10px)."
+      },
+      {
+        "name": "pin-glow",
+        "value": "1s ease",
+        "purpose": "One-off glow when an item is pinned."
+      }
+    ],
+    "breakpoints": [],
+    "layout": {
+      "panelWidth": "400px",
+      "panelBackdrop": "rgba(10,10,10,0.88) + blur(6px)",
+      "modalWidth": "650px"
+    }
+  },
+  "components": [
+    {
+      "name": "Blue Button",
+      "kind": "button",
+      "refersTo": "button-blue",
+      "description": "Default action.",
+      "html": "<button class=\"ds-btn ds-btn-blue\">New trade</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 10px;border:1px solid;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;font-size:13px;line-height:1;color:#fff;cursor:pointer;transition:background-color .2s ease;border-radius:0} .ds-btn-blue{background:#0f304d;border-color:#4c4c7d} .ds-btn-blue:hover,.ds-btn-blue:focus-visible{background:#133c60} .ds-btn:focus-visible{outline:1px solid #fff8e1} .ds-btn:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Gold Button",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "Highlighted or new-feature action.",
+      "html": "<button class=\"ds-btn ds-btn-gold\">Got it</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 10px;border:1px solid;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;font-size:13px;line-height:1;color:#fff;cursor:pointer;border-radius:0} .ds-btn-gold{background:#5a3806;border-color:#8a5609} .ds-btn:focus-visible{outline:1px solid #fff8e1} .ds-btn:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Red Button",
+      "kind": "button",
+      "refersTo": "button-red",
+      "description": "Destructive action.",
+      "html": "<button class=\"ds-btn ds-btn-red\">Delete</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 10px;border:1px solid;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;font-size:13px;line-height:1;color:#fff;cursor:pointer;transition:background-color .2s ease;border-radius:0} .ds-btn-red{background:#5a0a09;border-color:#6d2725} .ds-btn-red:hover,.ds-btn-red:focus-visible{background:#730d0c} .ds-btn:focus-visible{outline:1px solid #fff8e1} .ds-btn:active{filter:brightness(.9)}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Text field.",
+      "html": "<input class=\"ds-input\" placeholder=\"Folder title\">",
+      "css": ".ds-input{width:100%;max-width:400px;height:30px;padding:0 10px;border:0;background:#1e2124;color:#fff;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;border-radius:0} .ds-input:hover{background:#24282c} .ds-input:focus-visible{outline:1px solid #8a5609}"
+    },
+    {
+      "name": "Root Page Tabs",
+      "kind": "nav",
+      "refersTo": "tab",
+      "description": "Bookmarks / History switch.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab ds-tab-active\">Bookmarks</button><button class=\"ds-tab\">History</button></div>",
+      "css": ".ds-tabs{display:flex;border-bottom:1px solid #373737;width:400px;background:#0a0a0a} .ds-tab{width:50%;padding:5px 0;margin-bottom:-1px;border:0;border-bottom:1px solid transparent;background:transparent;color:#fff;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;font-size:14px;cursor:pointer;transition:background-color .2s ease,border-color .2s ease} .ds-tab:hover,.ds-tab:focus-visible{background:#533e22;color:#e9cf9f} .ds-tab:active{background:#5a3806} .ds-tab-active{background:#5a3806;color:#e9cf9f;border-color:#8a5609}"
+    },
+    {
+      "name": "Folder",
+      "kind": "custom",
+      "refersTo": "folder-header",
+      "description": "Signature: a Folder of Trades.",
+      "html": "<div class=\"ds-folder\"><div class=\"ds-folder-head\"><span class=\"ds-folder-title\">Mapping gear</span><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M7 10l5 5 5-5z\"/></svg></div><ul class=\"ds-trades\"><li><a class=\"ds-trade\" href=\"#\">Helmet: life + res</a></li><li><a class=\"ds-trade\" href=\"#\">Boots: 30% move speed</a></li></ul></div>",
+      "css": ".ds-folder{width:380px;border:1px solid #4c4c7d;background:#0a0a0a} .ds-folder-head{display:flex;align-items:center;gap:8px;padding:5px 10px;background:#0f304d;color:#fff;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;font-size:15px} .ds-folder-title{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .ds-trades{margin:0;padding:0;list-style:none;border-top:1px solid #4c4c7d} .ds-trades li{border-bottom:1px solid rgba(76,76,125,.4)} .ds-trade{display:block;padding:6px 7px;color:#fff;text-decoration:none;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;font-size:14px;background:linear-gradient(to right,rgba(138,86,9,0),rgba(138,86,9,0));transition:background .2s ease} .ds-trade:hover,.ds-trade:focus-visible{background:linear-gradient(to right,rgba(138,86,9,.4),rgba(138,86,9,0));outline:none} .ds-trade:active{background:rgba(138,86,9,.5)}"
+    },
+    {
+      "name": "Alert",
+      "kind": "card",
+      "description": "Fill-and-edge status box.",
+      "html": "<div class=\"ds-alert\">Folder imported.</div>",
+      "css": ".ds-alert{display:flex;align-items:center;padding:8px;border:1px solid #5e9954;background:#4b7e42;color:#fff;font-family:FontinSmallCaps,Verdana,Arial,sans-serif;font-size:14px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Stash Tab",
+    "overview": "The panel is a stash tab bolted onto the trade site: ordered compartments, colour by role, dense and businesslike. A\nplayer opens it to find a saved search in a second, not to admire it. Everything sits in a fixed 400px column on the\nright of the page, on near-black blurred glass that keeps the site's artwork as a tint, and speaks the game's own UI\nlanguage: Fontin SmallCaps, square 1px-bordered slabs, a dark blue for containers and a tarnished gold for whatever\nis active.\n\nThe panel has its own identity, but it never competes with the site. Where it mirrors a site control (the bookmark\nsearch box copies the trade site's \"Search Items...\" field), it copies it on purpose so the two read as one.\n\nRejected outright: rounded SaaS cards with soft drop shadows, any light theme, and saturated neon or gamer-overlay\ngradients.",
+    "keyCharacteristics": [
+      "Fixed 400px right-hand column on near-black blurred glass.",
+      "Fontin SmallCaps everywhere, with per-locale fallbacks.",
+      "Square corners, 1px borders a shade lighter than their fill.",
+      "Blue means container, gold means active, red means destructive.",
+      "Motion is short (0.2s ease) and mostly hover feedback."
+    ],
+    "rules": [
+      {
+        "name": "The Fill-and-Edge Rule",
+        "body": "Every coloured surface is a deep fill with a 1px border in its lighter twin (blue with",
+        "section": "colors"
+      },
+      {
+        "name": "The Gold Means Now Rule",
+        "body": "Gold marks what is active or new (current tab, changelog, hover on a trade). Never use",
+        "section": "colors"
+      },
+      {
+        "name": "The No Drop Shadow Rule",
+        "body": "Nothing casts a shadow. Separation is a border, a fill change or glass.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep every corner square (0 radius).",
+      "**Do** pair each coloured fill with its 1px lighter edge.",
+      "**Do** use gold only for what is active, new or hovered.",
+      "**Do** set text in FontinSmallCaps at weight 400 and keep the per-locale font overrides.",
+      "**Do** keep motion at 0.2s ease, and show keyboard focus (`:focus-visible`) on every control.",
+      "**Do** keep the panel at 400px and shift the site aside rather than cover it."
+    ],
+    "donts": [
+      "**Don't** add rounded cards or drop shadows; only the inset pin glow and inset wells exist.",
+      "**Don't** introduce a light theme or light surfaces.",
+      "**Don't** use saturated neon accents or flashy gradients; the only gradients are the hover sweep and the header fade.",
+      "**Don't** use bold weights for hierarchy."
+    ]
+  }
+}
