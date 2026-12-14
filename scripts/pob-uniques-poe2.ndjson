@@ -1,5 +1,4 @@
 {"unique":"Ab Aeterno","multiBase":true}
-{"unique":"Aerisvane's Wings","multiBase":true}
 {"unique":"Against the Darkness","fixed":[]}
 {"unique":"Alkem Eira","multiBase":true}
 {"unique":"Alpha's Howl","multiBase":true}
@@ -111,7 +110,6 @@
 {"unique":"Heatshiver","multiBase":true}
 {"unique":"Heroic Tragedy","fixed":["stat_3787436548"]}
 {"unique":"Hoghunt","multiBase":true}
-{"unique":"Horns of Bynden","multiBase":true}
 {"unique":"Hrimnor's Hymn","multiBase":true}
 {"unique":"Hyrri's Ire","multiBase":true}
 {"unique":"Hysseg's Claw","multiBase":true}
@@ -128,14 +126,13 @@
 {"unique":"Kaom's Heart","multiBase":true}
 {"unique":"Keeper of the Arc","multiBase":true}
 {"unique":"Killjoy","multiBase":true}
-{"unique":"Kingsguard","multiBase":true}
 {"unique":"Kitoko's Current","multiBase":true}
 {"unique":"Leer Cast","multiBase":true}
 {"unique":"Legionstride","multiBase":true}
 {"unique":"Leopold's Applause","multiBase":true}
 {"unique":"Lightning Coil","multiBase":true}
 {"unique":"Lochtonial Caress","multiBase":true}
-{"unique":"Loreweave","fixed":["stat_3032590688","stat_691932474","stat_803737631","stat_3917489142","stat_2306002879","stat_3655769732","stat_2891184298","stat_798767971"],"multiBase":true}
+{"unique":"Loreweave","fixed":["stat_3032590688","stat_803737631","stat_3917489142","stat_3655769732","stat_2891184298","stat_798767971"],"multiBase":true}
 {"unique":"Luminous Pace","multiBase":true}
 {"unique":"Lycosidae","multiBase":true}
 {"unique":"Maligaro's Virtuosity","multiBase":true}
@@ -147,7 +144,7 @@
 {"unique":"Mind of the Council","multiBase":true}
 {"unique":"Mist Whisper","multiBase":true}
 {"unique":"Mjölner","multiBase":true}
-{"unique":"Morior Invictus","fixed":["stat_3523867985","stat_1016362888"],"multiBase":true}
+{"unique":"Morior Invictus","fixed":["stat_1016362888"],"multiBase":true}
 {"unique":"Myris Uxor","multiBase":true}
 {"unique":"Nazir's Judgement","multiBase":true}
 {"unique":"Necromantle","multiBase":true}
@@ -224,7 +221,6 @@
 {"unique":"The Bringer of Rain","multiBase":true}
 {"unique":"The Coming Calamity","multiBase":true}
 {"unique":"The Covenant","multiBase":true}
-{"unique":"The Dancing Mirage","multiBase":true}
 {"unique":"The Devouring Diadem","multiBase":true}
 {"unique":"The Empty Roar","multiBase":true}
 {"unique":"The Eternal Spark","multiBase":true}
@@ -277,3 +273,8 @@
 {"unique":"Wulfsbane","multiBase":true}
 {"unique":"Yriel's Fostering","multiBase":true}
 {"unique":"Zerphi's Serape","multiBase":true}
+{"unique":"Agnar","multiBase":true}
+{"unique":"Hiltless","multiBase":true}
+{"unique":"Midnight Braid","multiBase":true}
+{"unique":"Shiversting","multiBase":true}
+{"unique":"Umbilicus Immortalis","multiBase":true}
