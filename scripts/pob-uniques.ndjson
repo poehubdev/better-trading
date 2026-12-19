@@ -12,7 +12,7 @@
 {"unique":"Circle of Regret","fixed":["pseudo_adds_lightning_damage","stat_3336890334"]}
 {"unique":"Combat Focus","multiBase":true}
 {"unique":"Destructive Aspiration","fixed":["stat_3787436548"]}
-{"unique":"Doryani's Delusion","fixed":["pseudo_increased_movement_speed","stat_2250533757"],"multiBase":true}
+{"unique":"Doryani's Delusion","fixed":["stat_3299347043","pseudo_increased_movement_speed","stat_2250533757"],"multiBase":true}
 {"unique":"Elegant Hubris","fixed":["stat_3787436548"]}
 {"unique":"Extinguishing Grasp","fixed":["stat_3787436548"]}
 {"unique":"Festering Vengeance","fixed":["stat_3787436548"]}
